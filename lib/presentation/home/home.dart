@@ -62,8 +62,10 @@ class _HomePageState extends State<HomePage> {
           Row(
             children: [
               ElevatedButton(onPressed: () {}, child: Text("أذكار الصباح")),
-              ElevatedButton(onPressed: () {}, child: Text("أذكار الصباح")),
-              ElevatedButton(onPressed: () {}, child: Text("أذكار الصباح")),
+              AppHorizontalSpacing().mediam,
+              ElevatedButton(onPressed: () {}, child: Text("أذكار المساء")),
+              AppHorizontalSpacing().mediam,
+              ElevatedButton(onPressed: () {}, child: Text("أذكار النوم")),
             ],
           ),
           AppVerticalSpacing().large,

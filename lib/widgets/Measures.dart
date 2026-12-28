@@ -23,9 +23,9 @@ class AppVerticalSpacing {
 }
 
 class AppHorizontalSpacing {
-  get extraSmall => SizedBox(height: AppSpacing.xs);
-  get small => SizedBox(height: AppSpacing.sm);
-  get mediam => SizedBox(height: AppSpacing.md);
-  get large => SizedBox(height: AppSpacing.lg);
-  get xlarge => SizedBox(height: AppSpacing.xl);
+  get extraSmall => SizedBox(width: AppSpacing.xs);
+  get small => SizedBox(width: AppSpacing.sm);
+  get mediam => SizedBox(width: AppSpacing.md);
+  get large => SizedBox(width: AppSpacing.lg);
+  get xlarge => SizedBox(width: AppSpacing.xl);
 }
