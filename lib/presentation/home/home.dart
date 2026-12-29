@@ -61,11 +61,13 @@ class _HomePageState extends State<HomePage> {
         children: [
           Row(
             children: [
+              Spacer(),
               ElevatedButton(onPressed: () {}, child: Text("أذكار الصباح")),
               AppHorizontalSpacing().mediam,
               ElevatedButton(onPressed: () {}, child: Text("أذكار المساء")),
               AppHorizontalSpacing().mediam,
               ElevatedButton(onPressed: () {}, child: Text("أذكار النوم")),
+              Spacer(),
             ],
           ),
           AppVerticalSpacing().large,
@@ -83,7 +85,9 @@ class _HomePageState extends State<HomePage> {
                 ),
               ],
             ),
-            child: Center(child: Text("data")),
+            child: Center(
+              child: Text("أدعية نبوية", style: AppTextStyles.heading),
+            ),
           ),
           AppVerticalSpacing().large,
           Container(
